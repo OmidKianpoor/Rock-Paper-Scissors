@@ -1,0 +1,14 @@
+C:\Users\USER\Desktop\C# project\sang,kaqaz,qeychi\bin\Debug\net9.0\sang,kaqaz,qeychi.exe
+C:\Users\USER\Desktop\C# project\sang,kaqaz,qeychi\bin\Debug\net9.0\sang,kaqaz,qeychi.deps.json
+C:\Users\USER\Desktop\C# project\sang,kaqaz,qeychi\bin\Debug\net9.0\sang,kaqaz,qeychi.runtimeconfig.json
+C:\Users\USER\Desktop\C# project\sang,kaqaz,qeychi\bin\Debug\net9.0\sang,kaqaz,qeychi.dll
+C:\Users\USER\Desktop\C# project\sang,kaqaz,qeychi\bin\Debug\net9.0\sang,kaqaz,qeychi.pdb
+C:\Users\USER\Desktop\C# project\sang,kaqaz,qeychi\obj\Debug\net9.0\sang,kaqaz,qeychi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\C# project\sang,kaqaz,qeychi\obj\Debug\net9.0\sang,kaqaz,qeychi.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\C# project\sang,kaqaz,qeychi\obj\Debug\net9.0\sang,kaqaz,qeychi.AssemblyInfo.cs
+C:\Users\USER\Desktop\C# project\sang,kaqaz,qeychi\obj\Debug\net9.0\sang,kaqaz,qeychi.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\C# project\sang,kaqaz,qeychi\obj\Debug\net9.0\sang,kaqaz,qeychi.dll
+C:\Users\USER\Desktop\C# project\sang,kaqaz,qeychi\obj\Debug\net9.0\refint\sang,kaqaz,qeychi.dll
+C:\Users\USER\Desktop\C# project\sang,kaqaz,qeychi\obj\Debug\net9.0\sang,kaqaz,qeychi.pdb
+C:\Users\USER\Desktop\C# project\sang,kaqaz,qeychi\obj\Debug\net9.0\sang,kaqaz,qeychi.genruntimeconfig.cache
+C:\Users\USER\Desktop\C# project\sang,kaqaz,qeychi\obj\Debug\net9.0\ref\sang,kaqaz,qeychi.dll
